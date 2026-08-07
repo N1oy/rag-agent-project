@@ -1,0 +1,324 @@
+{
+  "summary": {
+    "total": 20,
+    "retrieval_hit_rate": 1.0,
+    "answer_accuracy": 0.85
+  },
+  "results": [
+    {
+      "question": "活期存款和定期存款有什么区别？",
+      "keywords": [
+        "活期",
+        "定期",
+        "利率",
+        "随时存取"
+      ],
+      "answer": "根据资料，活期存款可以随时存取，流动性强，但利率较低；定期存款约定存期，利率通常高于活期存款，存期越长利率一般越高，提前支取会按活期利率计息。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "定期存款提前支取会怎么计息？",
+      "keywords": [
+        "提前支取",
+        "活期利率"
+      ],
+      "answer": "定期存款提前支取会按活期利率计息。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "银行理财产品保本吗？",
+      "keywords": [
+        "不保本",
+        "亏损"
+      ],
+      "answer": "银行理财产品不保本保息，可能发生本金亏损。",
+      "retrieval_hit": true,
+      "answer_pass": false,
+      "judge_votes": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "question": "理财产品风险等级一般如何划分？",
+      "keywords": [
+        "R1",
+        "R5"
+      ],
+      "answer": "根据资料，理财产品通常按风险等级划分为 R1 到 R5 五个等级。R1 风险最低，多为保本或低波动产品；R5 风险最高，可能投资股票、衍生品等，净值波动大，适合风险承受能力强的投资者。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "R5 风险等级的理财产品有什么特点？",
+      "keywords": [
+        "股票",
+        "衍生品",
+        "高风险"
+      ],
+      "answer": "根据资料，R5 风险等级的理财产品风险最高，可能投资股票、衍生品等，净值波动大，适合风险承受能力强的投资者。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "货币基金有什么特点？",
+      "keywords": [
+        "风险较低",
+        "流动性",
+        "余额宝"
+      ],
+      "answer": "货币基金主要投资于短期货币工具，如银行存款、同业存单、短期国债等，风险较低、流动性好，常见的有余额宝等产品，适合存放短期闲钱。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "股票型基金的风险收益特征是什么？",
+      "keywords": [
+        "波动",
+        "收益",
+        "风险"
+      ],
+      "answer": "根据相关资料，股票型基金主要投资于股票市场，长期来看收益潜力较高，但净值波动较大，可能发生较大亏损，风险和收益都更高，适合风险承受能力较强、投资期限较长的投资者。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "为什么国债的风险很低？",
+      "keywords": [
+        "国家信用",
+        "违约风险"
+      ],
+      "answer": "根据资料，国债是由国家发行的债券，以国家信用为担保，因此违约风险很低。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "国债收益率和银行存款、股票基金相比如何？",
+      "keywords": [
+        "高于",
+        "银行存款",
+        "低于",
+        "股票型基金"
+      ],
+      "answer": "根据资料，国债的收益率通常高于同期银行存款利率，但低于股票型基金的长期平均收益。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "什么是基金定投？有什么好处？",
+      "keywords": [
+        "固定时间",
+        "固定金额",
+        "摊薄平均成本"
+      ],
+      "answer": "根据【资料】，基金定投是指投资者在固定时间、以固定金额投资于同一只基金的方式。其好处是：通过长期分批买入，摊薄平均成本，降低择时风险，适合长期积累财富的普通投资者。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "购买保险时为什么要如实告知？",
+      "keywords": [
+        "如实告知",
+        "拒赔",
+        "理赔"
+      ],
+      "answer": "根据资料，购买保险时如实告知是因为：如果投保人故意隐瞒或虚假告知，保险公司有权拒绝理赔或解除合同；如实告知是保险合同成立和理赔顺利的前提。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "重疾险是如何赔付的？",
+      "keywords": [
+        "一次性赔付",
+        "保额"
+      ],
+      "answer": "根据资料，重疾险在被保险人确诊合同约定的重大疾病时，按约定保额一次性赔付保险金。赔付金额可以用于治疗费用和弥补患病期间的收入损失，与医疗费用实际支出无关。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "房贷利率一般有哪两种类型？",
+      "keywords": [
+        "固定利率",
+        "浮动利率",
+        "LPR"
+      ],
+      "answer": "房贷利率一般分为固定利率和浮动利率两种。",
+      "retrieval_hit": true,
+      "answer_pass": false,
+      "judge_votes": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "question": "信用卡免息期是什么？",
+      "keywords": [
+        "账单日",
+        "还款日",
+        "免息"
+      ],
+      "answer": "信用卡免息期是指从账单日到还款日之间的时间段，在此期间内全额还款无需支付利息。不同银行的免息期长短不同，一般在20天到56天之间。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "信用卡逾期会有什么后果？",
+      "keywords": [
+        "逾期",
+        "征信",
+        "违约金"
+      ],
+      "answer": "信用卡逾期未还款会产生违约金和利息，并上报个人征信系统，影响持卡人的信用记录，严重时会影响后续贷款和信用卡申请。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "逾期记录会影响什么？",
+      "keywords": [
+        "征信",
+        "贷款",
+        "信用卡"
+      ],
+      "answer": "根据资料，逾期记录会影响后续的贷款审批、信用卡申请等金融活动，并影响个人信用记录；严重时会影响后续贷款和信用卡申请。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "纸黄金和实物黄金有什么区别？",
+      "keywords": [
+        "纸黄金",
+        "实物黄金",
+        "黄金ETF"
+      ],
+      "answer": "根据资料，纸黄金和实物黄金的主要区别如下：\n\n- **实物黄金**包括金条、金币和金饰，其中金条和金币更接近投资属性，而金饰因包含较高加工费和品牌溢价，投资价值相对较低。\n- **纸黄金**是银行推出的一种记账式黄金投资产品，投资者按银行报价买卖黄金份额，不涉及实物交割，交易方便、起点较低。",
+      "retrieval_hit": true,
+      "answer_pass": false,
+      "judge_votes": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "question": "影响黄金价格的因素有哪些？",
+      "keywords": [
+        "美元",
+        "通胀",
+        "地缘政治"
+      ],
+      "answer": "影响黄金价格的因素主要包括美元汇率、通货膨胀预期、地缘政治风险和市场避险情绪。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "个人年度购汇额度是多少？",
+      "keywords": [
+        "5万美元"
+      ],
+      "answer": "个人年度便利化购汇额度为等值5万美元。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "银行营销人员推荐产品时应注意什么？",
+      "keywords": [
+        "风险测评",
+        "匹配",
+        "不得夸大"
+      ],
+      "answer": "根据资料，银行营销人员推荐产品时，应当根据客户的风险测评结果推荐匹配风险等级的产品，不得夸大收益或隐瞒风险。",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "judge_votes": [
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

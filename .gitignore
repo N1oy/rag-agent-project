@@ -1,0 +1,7 @@
+.venv/
+chroma_db/
+__pycache__/
+.env
+*.pyc
+models/
+chroma_selfcheck/
